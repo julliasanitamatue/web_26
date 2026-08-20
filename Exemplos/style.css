@@ -1,0 +1,26 @@
+body {
+    background-color:cornflowerblue;
+}
+
+h1 {
+    color: white;
+    background-color: black;
+    text-align: center;
+    font-family: "comic sans MS",sans-serif;
+}
+/*:hover é quando o mause passa por cima*/
+h1:hover{
+    color:white;
+}
+.atividade{
+    color: pink;
+}
+
+
+a{
+    text-decoration: none;
+    font-size: 24px;
+    /*negreito font weight*/
+    font-weight: bold;
+
+}

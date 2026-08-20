@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/html" xmlns="http://www.w3.org/1999/html">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<!--titulo-->
+<h1>Exemplos de formularios</h1>
+
+
+<!--o metedo deve ser post-->
+
+<!--form(para funcionar o input)-->
+<form action="" method="get">
+
+
+<!--    input(dar nome(name) -->
+<!--    type (definir o que quer nome, numero etc)-->
+<!--exemplo 1 de um label e input-->
+<!--    adicionar um prefixo form_nome (pra saber que esta vindo do formulario)-->
+<!--    o name deve começa com form-->
+    <label>
+        nome:
+        <input name="form_nome" type="text" placeholder="digite seu nome " required><br>
+    </label>
+
+
+<!-- exemplo 2 de label e input-->
+<!--    label ( para indicar o que a pessoa vai inserir-->
+<!--    id for ( serve para conectar o label e o input)-->
+<!--    placeholder (sugestao para o usuario do que por na caixa)-->
+    <label for="input2">sobrenome:</label>
+    <input id="input2" name="sobrenome" type="text" placeholder="ex: medeiros">
+
+
+    <br>
+    <br>
+<!--colocar idade-->
+    <label>
+        idade:
+        <input name="form_idade" type="number">
+    </label>
+
+
+    <br>
+    <br>
+<!--colocar data-->
+     <label>
+        data de nascimento:
+        <input name="form_data_nascimento" type="date">
+    </label>
+
+
+     <br>
+     <br>
+<!--colocar senha-->
+     <label>
+        senha:
+        <input name="form_senha" type="password">
+     </label>
+<br>
+<br>
+<!--    no input radio os names devem ser iguais-->
+<!--escolher apenas uma opção-->
+    <label> qual o ano atual do seu ensino medio</label>
+    <br>
+
+<!--    value ( vai aparecer na opçao)-->
+<!--    1 opcao-->
+    <label>
+        <input name="form_em" value="1" type="radio">
+        1 EM
+    </label>
+    <br>
+
+<!--   2 opcao -->
+   <label>
+        <input name="form_em" value="2" type="radio">
+        2 EM
+    </label>
+    <br>
+
+<!--   3 opcao -->
+   <label>
+        <input name="form_em" value="3" type="radio">
+        3 EM
+    </label>
+    <br>
+    <br>
+
+    <label> qual a sua carteira de motorista </label><br>
+
+
+<!--    checkbox (marca quantas opcao eu quero-->
+    <label>
+         <input name="form_carro" type="checkbox">
+        carro
+    </label>
+   <br>
+
+    <label>
+         <input name="form_moto" type="checkbox">
+        moto
+    </label>
+    <br>
+
+    <label>
+         <input name="form_caminhao" type="checkbox">
+        caminhao
+    </label>
+    <br>
+
+     <label>
+         <input name="form_onibus" type="checkbox">
+        onibus
+    </label>
+    <br>
+
+    <br>
+    <br>
+
+<!--    textarea rows(quantas linhas  e colunas eu quero dentro do input)-->
+    <label>
+        comentario:
+        <br>
+        <textarea rows="10" cols="15"></textarea>
+    </label>
+
+    <br>
+    <br>
+<!--    menu suspenso(clicar e aparecer opcoes)-->
+    <label>
+        cidade
+        <select name="form_cidade">
+            <option value="guararapes">guararapes</option>
+            <option value="aracatuba">araçatuba</option>
+            <option value="rubiacea">rubiacea</option>
+        </select>
+    </label>
+
+
+    <br>
+    <br>
+
+<!--    button (para adicionar um botao pra salvara informação)-->
+<!--    sempre vai ser submit -->
+<!--    type adicionar o tipo de informaçã0
+-->
+    <button type="submit"> salvar </button>
+    <button type="reset"> limpar </button>
+
+
+
+</form>
+
+</body>
+</html>
